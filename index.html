@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="ta"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tamil Tech Finds Daily Deals | தினசரி Deals</title>
+<meta name="description" content="தினமும் நல்ல product deals Tamil-ல எளிமையா. Daily deals, price may change.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0a0a0a;color:#fff}
+a{color:inherit;text-decoration:none}.wrap{max-width:1080px;margin:auto;padding:18px}
+header{display:flex;align-items:center;gap:14px;padding:10px 0}header img{width:62px;height:62px;border-radius:16px;border:2px solid #ffc107}
+h1{margin:0;font-size:clamp(26px,6vw,44px)}h1 span{color:#ffc107}.sub{color:#ddd;margin-top:4px}
+.hero{background:linear-gradient(135deg,#1c1c1c,#000);border:1px solid #ffc10755;border-radius:22px;padding:22px;margin:14px 0}
+.hero h2{margin:0 0 8px;font-size:clamp(22px,5vw,34px)}.hero p{color:#e8e8e8;line-height:1.6;margin:0}
+.note{background:#ffc107;color:#000;font-weight:700;border-radius:12px;padding:10px 14px;margin:14px 0}
+.controls{position:sticky;top:0;background:#0a0a0aee;padding:12px 0;z-index:5}
+input,select{width:100%;padding:14px;border-radius:14px;border:1px solid #444;background:#171717;color:#fff;font-size:16px}
+.row{display:grid;grid-template-columns:2fr 1fr;gap:10px}@media(max-width:640px){.row{grid-template-columns:1fr}}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.chip{border:1px solid #ffc107;color:#ffc107;background:#111;padding:8px 14px;border-radius:999px;cursor:pointer;font-weight:700}
+.chip.on{background:#ffc107;color:#000}
+h2.sec{margin:28px 0 6px;font-size:26px}h2.sec span{color:#ffc107}.secsub{color:#ccc;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:#151515;border:1px solid #333;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card:hover{border-color:#ffc107}.no{align-self:flex-start;background:#ffc107;color:#000;font-weight:900;border-radius:999px;padding:3px 11px;font-size:13px}
+.card h3{margin:2px 0;font-size:19px;line-height:1.35}.meta{color:#bbb;font-size:14px}.price{font-size:28px;font-weight:900;color:#ffc107}
+.buy{margin-top:auto;background:#ffc107;color:#000;text-align:center;font-weight:900;padding:13px;border-radius:13px}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.links a{border:1px solid #ffc107;color:#ffc107;padding:10px 16px;border-radius:999px;font-weight:700}
+footer{color:#aaa;text-align:center;padding:30px 10px;line-height:1.7}.empty{color:#ccc;padding:24px;text-align:center}
+</style></head><body><div class="wrap">
+<header><img src="logo.jpg" alt="Tamil Tech Finds"><div><h1>Tamil Tech Finds <span>Daily Deals</span></h1><div class="sub">தினசரி Deals • தமிழில் எளிமையா</div></div></header>
+<section class="hero"><h2>இன்னைக்கு நல்ல deals, ஒரே இடத்துல 🌾</h2><p>Kitchen, Gadgets, Fashion, Home products — number வச்சு easy-ஆ கண்டுபிடிங்க. Video-ல சொன்ன number-ஐ இங்க search பண்ணுங்க.</p></section>
+<div class="note">விலை மாறலாம் • Price may change — வாங்குறதுக்கு முன்னாடி site-ல final price check பண்ணுங்க.</div>
+<div class="controls"><div class="row"><input id="q" type="search" placeholder="Search product / number… உதா: kettle, 12"><select id="sort"><option value="new">புதுசு முதல்ல • Newest</option><option value="low">விலை கம்மி • Price low</option><option value="high">விலை அதிகம் • Price high</option></select></div>
+<div class="chips" id="chips"></div></div>
+<h2 class="sec">🌾 <span>Pongal</span> Deals</h2><p class="secsub">Pongal-க்கு useful-ஆன kitchen, home, fashion picks.</p><div class="grid" id="pongal"></div>
+<h2 class="sec">எல்லா <span>Deals</span> • All Deals</h2><p class="secsub" id="count"></p><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>Deal கிடைக்கல-ங்க. வேற word search பண்ணுங்க.</div>
+<h2 class="sec">மேலும் <span>பாருங்க</span></h2><div class="links">
+<a href="https://yt-cabs.github.io/tamil-tech-finds-blog/">Blog</a>
+<a href="https://yt-cabs.github.io/tamil-tech-finds-designs/">Design Store</a>
+<a href="https://yt-cabs.github.io/tamil-tech-finds-tools/">Free Tools</a>
+<a href="https://yt-cabs.github.io/tamil-tech-finds-links/">Product Links</a>
+<a href="https://www.instagram.com/tamil.tech.finds/">Instagram</a>
+<a href="https://www.youtube.com/@TamilTechFinds-n7r">YouTube</a>
+<a href="https://www.facebook.com/profile.php?id=61598021855945">Facebook</a>
+<a href="https://www.threads.com/@tamil.tech.finds">Threads</a>
+<a href="https://in.pinterest.com/tamiltechfinds/">Pinterest</a></div>
+<footer>Tamil Tech Finds • தினமும் AI tips | Product finds<br>விலை மாறலாம் • Price may change</footer></div>
+<script>
+const DEALS=[{"date": "2026-12-28", "price": 1899, "product": "boAt Stone 350 Pro Plus Speaker", "site": "ExtraPe / Flipkart", "url": "https://fkrt.co/lotZuJ", "no": 17, "cat": "Gadgets", "pongal": false}, {"date": "2026-12-28", "price": 1000, "product": "Philips HP8100/46 Hair Dryer", "site": "EarnKaro / Flipkart", "url": "https://fktr.in/kkptCyv", "no": 16, "cat": "Grooming", "pongal": false}, {"date": "2026-12-28", "price": 720, "product": "MYRIE Dusty Blue Kurta Set", "site": "AJIO", "url": "https://ajiio.in/bgPeNdp", "no": 15, "cat": "Fashion", "pongal": true}, {"date": "2026-12-28", "price": 378, "product": "Mini Hand Fan", "site": "Meesho", "url": "https://www.meesho.com/af_invite/451160656:youtube_long_form:19526905?p_id=234075014&ext_id=9hh40e&utm_source=extranet&_ref_cid=19526905&_ref_host=affiliate.meesho.com", "no": 14, "cat": "Home", "pongal": true}, {"date": "2026-12-28", "price": 4451, "product": "Philips Air Fryer NA120", "site": "ExtraPe / Flipkart", "url": "https://fkrt.co/2B6s3Z", "no": 13, "cat": "Kitchen", "pongal": true}, {"date": "2026-12-28", "price": 2099, "product": "Philips Trimmer BT3431", "site": "EarnKaro / Flipkart", "url": "https://fktr.in/esrM8qv", "no": 12, "cat": "Grooming", "pongal": false}, {"date": "2026-12-28", "price": 1699, "product": "Zouk Office Handbag", "site": "AJIO", "url": "https://ajiio.in/C5zSSA1", "no": 11, "cat": "Fashion", "pongal": false}, {"date": "2026-12-27", "price": 1575, "product": "Puma Smashic Sneakers", "site": "AJIO", "url": "https://ajiio.in/MoIDc3r", "no": 10, "cat": "Fashion", "pongal": false}, {"date": "2026-12-27", "price": 125, "product": "Compact Vegetable Chopper", "site": "Meesho", "url": "https://www.meesho.com/af_invite/451160656:youtube_long_form:19525929?p_id=224092807&ext_id=3pf347&utm_source=extranet&_ref_cid=19525929&_ref_host=affiliate.meesho.com", "no": 9, "cat": "Kitchen", "pongal": true}, {"date": "2026-12-27", "price": 749, "product": "WROGN Backpack 23L", "site": "ExtraPe / Myntra", "url": "https://myntr.in/L7q4at", "no": 8, "cat": "Fashion", "pongal": false}, {"date": "2026-12-27", "price": 2899, "product": "Butterfly Rapid 750W Mixer", "site": "EarnKaro / Flipkart", "url": "https://fktr.in/4MwUYcw", "no": 7, "cat": "Kitchen", "pongal": true}, {"date": "2026-12-27", "price": 479, "product": "Pigeon Electric Kettle 1.5L", "site": "ExtraPe / Flipkart", "url": "https://fkrt.co/MUKy9U", "no": 6, "cat": "Kitchen", "pongal": true}, {"date": "2026-12-27", "price": 300, "product": "Oversized T-Shirt Fashion Deal", "site": "AJIO", "url": "https://cuelinks.com/aff_c?offer_id=15783&aff_id=117974", "no": 5, "cat": "Fashion", "pongal": false}, {"date": "2026-12-27", "price": 392, "product": "2 Tier Kitchen Organizer", "site": "Meesho", "url": "https://www.meesho.com/mcc_invite/451160656:instagram_stories:19520765?p_id=460711639&ext_id=7mandj", "no": 4, "cat": "Kitchen", "pongal": true}, {"date": "2026-12-27", "price": 1399, "product": "Noise Icon 2 Smartwatch", "site": "EarnKaro / Flipkart", "url": "https://fktr.in/5ck2qr3", "no": 3, "cat": "Gadgets", "pongal": false}, {"date": "2026-12-27", "price": 1299, "product": "boAt Airdopes 201", "site": "Tata CLiQ", "url": "https://bitli.in/bqH488v", "no": 2, "cat": "Gadgets", "pongal": false}, {"date": "2026-12-27", "price": 119, "product": "Microfiber Cleaning Cloths Pack of 2", "site": "Meesho", "url": "https://www.meesho.com/af_invite/451160656:youtube_long_form:19489280?p_id=417408269&ext_id=6wiia5", "no": 1, "cat": "Home", "pongal": true}];
+let cat='All';
+const cats=['All',...new Set(DEALS.map(d=>d.cat))];
+const chips=document.getElementById('chips');
+cats.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c==='All'?' on':'');b.textContent=c==='All'?'எல்லாம் • All':c;b.onclick=()=>{cat=c;document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};chips.appendChild(b)});
+const esc=s=>s.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const fmt=d=>new Date(d+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+const card=d=>`<article class="card"><span class="no">No. ${d.no}</span><h3>${esc(d.product)}</h3><div class="meta">${esc(d.cat)} • ${esc(d.site)}</div><div class="price">₹${d.price.toLocaleString('en-IN')}</div><div class="meta">📅 ${fmt(d.date)} • விலை மாறலாம்</div><a class="buy" href="${esc(d.url)}" target="_blank" rel="noopener">வாங்குங்க • Buy →</a></article>`;
+function render(){
+ const q=document.getElementById('q').value.trim().toLowerCase(),sort=document.getElementById('sort').value;
+ let list=DEALS.filter(d=>(cat==='All'||d.cat===cat)&&(!q||d.product.toLowerCase().includes(q)||d.site.toLowerCase().includes(q)||String(d.no)===q.replace('no.','').trim()));
+ if(sort==='low')list=[...list].sort((a,b)=>a.price-b.price); if(sort==='high')list=[...list].sort((a,b)=>b.price-a.price);
+ document.getElementById('grid').innerHTML=list.map(card).join('');
+ document.getElementById('empty').hidden=list.length>0;
+ document.getElementById('count').textContent=list.length+' deals';
+ document.getElementById('pongal').innerHTML=DEALS.filter(d=>d.pongal).map(card).join('');
+}
+document.getElementById('q').addEventListener('input',render);document.getElementById('sort').addEventListener('change',render);render();
+</script></body></html>
